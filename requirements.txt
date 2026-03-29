@@ -1,0 +1,6 @@
+# No third-party Python packages are required: monitor.py and cpu_utilization.py
+# use only the standard library. This file exists so you can run:
+#   python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt
+#
+# Install the Google Cloud SDK (gcloud) separately; it is not a pip package:
+#   https://cloud.google.com/sdk/docs/install#linux
